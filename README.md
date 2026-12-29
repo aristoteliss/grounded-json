@@ -1,5 +1,10 @@
 # grounded-json
 
+[![Hugging Face Encoder](https://img.shields.io/badge/Hugging_Face-Encoder_ModernBERT-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/@@ENCODER@@)
+[![Hugging Face Language Model](https://img.shields.io/badge/Hugging_Face-Qwen3.5--0.8B-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/@@MODEL@@)
+
+**Models on Hugging Face:** [Encoder (`@@ENCODER@@`)](https://huggingface.co/@@ENCODER@@) | [Language model (`@@MODEL@@`)](https://huggingface.co/@@MODEL@@)
+
 Two small models read a text and give JSON. **They can only copy values that are in the text, word for word, and each value has a confidence.**
 
 Each subject has its own pair of models. The first subject is cybersecurity: the affected products and their versions.
