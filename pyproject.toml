@@ -1,0 +1,20 @@
+[project]
+name = "grounded-json"
+version = "0.1.0"
+description = "Two small models that extract JSON from a text, and can only copy values that are in the text"
+requires-python = ">=3.12"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+dependencies = ["numpy", "pydantic>=2", "llama-cpp-python", "huggingface-hub"]
+
+[project.optional-dependencies]
+encoder = ["torch", "transformers>=5", "safetensors"]
+
+[project.scripts]
+grounded-json = "grounded_json.extract:main"
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
