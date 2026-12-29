@@ -1,9 +1,11 @@
 # grounded-json
 
-[![Hugging Face Encoder](https://img.shields.io/badge/Hugging_Face-Encoder_ModernBERT-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/@@ENCODER@@)
-[![Hugging Face Language Model](https://img.shields.io/badge/Hugging_Face-Qwen3.5--0.8B-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/@@MODEL@@)
+[![Hugging Face Encoder](https://img.shields.io/badge/Hugging_Face-Encoder_ModernBERT-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/aristotelis/grounded-json-cve-ghsa-modernbert)
+[![Hugging Face Language Model](https://img.shields.io/badge/Hugging_Face-Qwen3.5--0.8B-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/aristotelis/grounded-json-cve-ghsa-qwen3.5-0.8b)
 
-**Models on Hugging Face:** [Encoder (`@@ENCODER@@`)](https://huggingface.co/@@ENCODER@@) | [Language model (`@@MODEL@@`)](https://huggingface.co/@@MODEL@@)
+**Models on Hugging Face:** [Encoder (`aristotelis/grounded-json-cve-ghsa-modernbert`)](https://huggingface.co/aristotelis/grounded-json-cve-ghsa-modernbert) | [Language model (`aristotelis/grounded-json-cve-ghsa-qwen3.5-0.8b`)](https://huggingface.co/aristotelis/grounded-json-cve-ghsa-qwen3.5-0.8b)
+
+![A security text goes to ModernBERT, which answers in about 16 ms. If it is not sure, Qwen3.5-0.8B answers. The result is JSON with only values from the text. 93.3% of the CVE texts are correct, with a mean time of 56 ms.](docs/grounded-json.png)
 
 Two small models read a text and give JSON. **They can only copy values that are in the text, word for word, and each value has a confidence.**
 
